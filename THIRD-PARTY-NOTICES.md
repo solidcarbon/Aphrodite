@@ -10,7 +10,7 @@ Local XPI verification uses PKI.js 3.4.3, ASN1.js 3.1.0 and bytestreamjs 2.0.1 u
 
 ## Chromium and Electron
 
-Aphrodite runs on **Electron 45.0.0** (MIT licence, © GitHub Inc. and Electron contributors), which includes **Chromium** (BSD-3-Clause and many other licences) and **Node.js** (MIT).
+Aphrodite runs on **Electron 45.5.0** (MIT licence, © GitHub Inc. and Electron contributors), which includes **Chromium** (BSD-3-Clause and many other licences) and **Node.js** (MIT).
 
 The full licence texts for Chromium and everything it bundles are in **`LICENSES.chromium.html`**, and Electron's licence is in **`LICENSE.electron.txt`**. Both are in the Aphrodite install folder.
 
@@ -33,7 +33,7 @@ The following are covered by the **MPL-2.0** (`licenses/MPL-2.0.txt`). Aphrodite
 | @remusao/smaz-compress | 2.2.0 | https://github.com/remusao/mono |
 | @remusao/smaz-decompress | 2.2.0 | https://github.com/remusao/mono |
 | @remusao/trie | 2.1.0 | https://github.com/remusao/mono |
-| dompurify (MPL-2.0 or Apache-2.0; used under Apache-2.0) | 3.4.17 | https://github.com/cure53/DOMPurify |
+| dompurify (MPL-2.0 or Apache-2.0; used under Apache-2.0) | 3.4.18 | https://github.com/cure53/DOMPurify |
 | Public Suffix List (the list of domain endings, as bundled inside tldts; used to tell where a site's name starts) | from tldts 7.4.18 | https://publicsuffix.org/list/ |
 
 ## Apache License 2.0
@@ -41,7 +41,7 @@ The following are covered by the **MPL-2.0** (`licenses/MPL-2.0.txt`). Aphrodite
 | Package | Version | Source |
 |---|---|---|
 | @mozilla/readability (© Arc90 Inc., Mozilla) | 0.6.0 | https://github.com/mozilla/readability |
-| dompurify (© Cure53 and contributors) | 3.4.17 | https://github.com/cure53/DOMPurify |
+| dompurify (© Cure53 and contributors) | 3.4.18 | https://github.com/cure53/DOMPurify |
 | pdfjs-dist (PDF.js, © Mozilla Foundation), used by the PDF viewer | 6.4.299 | https://github.com/mozilla/pdf.js |
 
 Licence text: `licenses/Apache-2.0.txt` (full text: https://www.apache.org/licenses/LICENSE-2.0).
@@ -103,7 +103,7 @@ The Converter also uses **PDF.js** and **DOMPurify**, listed above.
 
 ## Assistant engine
 
-The optional assistant runs on **llama.cpp** (MIT licence, © The ggml authors, https://github.com/ggml-org/llama.cpp), through **node-llama-cpp** (MIT licence, © Gilad S., https://github.com/withcatai/node-llama-cpp). The ready-built llama.cpp libraries ship inside the `@node-llama-cpp` packages for this system (the processor build and the Vulkan build). Aphrodite uses all of these **unmodified**.
+The optional assistant runs on **llama.cpp** (MIT licence, © The ggml authors, https://github.com/ggml-org/llama.cpp), through **node-llama-cpp** (MIT licence, © Gilad S., https://github.com/withcatai/node-llama-cpp). The ready-built llama.cpp libraries ship inside the `@node-llama-cpp` packages for this system (the processor build and the Vulkan build). Aphrodite uses the prebuilt native libraries unmodified. Its packaged JavaScript wrapper skips a redundant graphics probe in the isolated engine process and omits the command-line model suggestions.
 
 They are built with the packages below. Each one's own licence file is in its folder inside the Aphrodite install folder. The Blue Oak Model License text is in `licenses/BlueOak-1.0.0.txt`.
 
@@ -111,14 +111,10 @@ They are built with the packages below. Each one's own licence file is in its fo
 |---|---|---|---|
 | @huggingface/jinja | 0.5.11 | MIT | https://github.com/huggingface/huggingface.js |
 | @isaacs/fs-minipass | 4.0.1 | ISC | https://github.com/npm/fs-minipass |
-| @kwsites/file-exists | 1.1.1 | MIT | https://github.com/kwsites/file-exists |
-| @kwsites/promise-deferred | 1.1.1 | MIT | https://github.com/kwsites/promise-deferred |
-| @node-llama-cpp/win-x64 | 3.22.2 | MIT | https://github.com/withcatai/node-llama-cpp |
-| @node-llama-cpp/win-x64-vulkan | 3.22.2 | MIT | https://github.com/withcatai/node-llama-cpp |
+| @node-llama-cpp/win-x64 | 3.22.3 | MIT | https://github.com/withcatai/node-llama-cpp |
+| @node-llama-cpp/win-x64-vulkan | 3.22.3 | MIT | https://github.com/withcatai/node-llama-cpp |
 | @reflink/reflink | 0.1.19 | MIT | https://github.com/pnpm/reflink |
 | @reflink/reflink-win32-x64-msvc | 0.1.19 | MIT | https://github.com/pnpm/reflink |
-| @simple-git/args-pathspec | 1.0.4 | MIT | https://github.com/steveukx/git-js |
-| @simple-git/argv-parser | 1.1.1 | MIT | https://github.com/steveukx/git-js |
 | @tinyhttp/content-disposition | 2.2.4 | MIT | https://github.com/tinyhttp/tinyhttp |
 | ansi-escapes | 6.2.1 | MIT | https://github.com/sindresorhus/ansi-escapes |
 | ansi-regex | 5.0.1 | MIT | https://github.com/chalk/ansi-regex |
@@ -173,7 +169,7 @@ They are built with the packages below. Each one's own licence file is in its fo
 | nanoid | 5.1.16 | MIT | https://github.com/ai/nanoid |
 | node-addon-api | 8.9.2 | MIT | https://github.com/nodejs/node-addon-api |
 | node-api-headers | 1.9.0 | MIT | https://github.com/nodejs/node-api-headers |
-| node-llama-cpp | 3.22.2 | MIT | https://github.com/withcatai/node-llama-cpp |
+| node-llama-cpp | 3.22.3 | MIT | https://github.com/withcatai/node-llama-cpp |
 | onetime | 7.0.0 | MIT | https://github.com/sindresorhus/onetime |
 | ora | 9.4.1 | MIT | https://github.com/sindresorhus/ora |
 | parse-ms | 4.0.0 | MIT | https://github.com/sindresorhus/parse-ms |
@@ -192,7 +188,6 @@ They are built with the packages below. Each one's own licence file is in its fo
 | shebang-regex | 3.0.0 | MIT | https://github.com/sindresorhus/shebang-regex |
 | signal-exit | 3.0.7 | ISC | https://github.com/tapjs/signal-exit |
 | signal-exit | 4.1.0 | ISC | https://github.com/tapjs/signal-exit |
-| simple-git | 3.36.0 | MIT | https://github.com/steveukx/git-js |
 | sleep-promise | 9.1.0 | MIT | https://github.com/brummelte/sleep-promise |
 | slice-ansi | 7.1.2 | MIT | https://github.com/chalk/slice-ansi |
 | slice-ansi | 8.0.0 | MIT | https://github.com/chalk/slice-ansi |

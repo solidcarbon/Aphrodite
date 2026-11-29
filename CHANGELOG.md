@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.7.1 (2026-11-29)
+- When a site asks to open another app, you can remember your answer for that kind of link. Remembering is now opt-in.
+- Private windows and separate workspaces keep their own tracker lookup results. Link checks and local-network protection now also cover links opened in private windows, online PDFs, Reader View pages, and extension popups and panels.
+- PDF documents can follow redirects while the viewer checks each destination. Model downloads report disk-write failures.
+- Behind a proxy, requests that require a local-network check stop if the DNS resolver cannot answer, and later requests retry immediately. Strengthened local-network checks for WebRTC and WebTransport.
+- Fingerprint protection now covers more of a drawing when a site reads it back, applies inaudible noise to sound processed in audio worklets, and covers module workers more consistently.
+- Downloads use safer filenames, and the Converter removes more local file paths and personal details from Word and Excel files while adding size limits for oversized archives and spreadsheets.
+- Fixed Live Clips picture previews, tab-title animations when the window is minimised, the Privacy guide's Strict mode indicator when link checks are off, and the assistant's note on encrypted profile data.
+- Updated the browser engine, HTML sanitization in Reader View and the document converter, and the local assistant engine; improved how extensions respect site-access settings, and enabled the standard sandbox on Linux AppImage shortcuts.
+
 ## 3.7.0 (2026-11-26)
 - **Aphrodite's own connections go through your VPN extension.** Before, with a VPN extension on, what Aphrodite downloads by itself still went out with your own address: filter lists, update checks, the IP button, the time-zone lookup, the advertisers' list, extension stores, assistant models, privacy-policy checks and anonymous Live Clips. They now go through the VPN extension too.
 - **New setting: Aphrodite's own connections** (Settings → Privacy). **Through my VPN extension only** (the default): if the VPN can't be reached, they wait and try again, never around it. **VPN extension first, then my normal connection**: you're told when one goes around it. **Always my normal connection**: as before.
