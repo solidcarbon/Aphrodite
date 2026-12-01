@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.7.3 (2026-12-01)
+- **Shields keeps its count and receipt** when you stop a page from loading, and keeps counting what it blocks afterwards.
+- The **lock icon's permission dot** now shows only on the tab whose site you allowed something.
+- **Clicking anywhere in the page** closes the lock panel, the Shields panel and the menu.
+- **On Linux**, fingerprint protection also covers graphics-card names that carry driver details, and the Privacy guide's labels no longer get cut off.
+
 ## 3.7.2 (2026-11-29)
 - Separate presses of **Ctrl+Tab** return you to the previous tab. Hold Ctrl to keep cycling through recent tabs.
 - **Light and Dark** ease into each other with a slow, curved transition when animations are on.
