@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.8.1 (2026-12-02)
+- The **back button's** highlight no longer runs into the sidebar.
+- **Tooltips** stay Aphrodite's own when a button's label changes under the pointer, such as the shield after a click, instead of the system's white one.
+
 ## 3.8.0 (2026-12-02)
 - **Live Clip sizes in the sidebar.** Right-click a clip to choose its size: Line (as before), Half line (two side by side), Half, Wide (with its graph) or Big. Move clips up or down from the same menu, or stack one with the clip above so they take turns in one place.
 - **Studio → Layout** sets how tall the sidebar's Live Clips box can get.
