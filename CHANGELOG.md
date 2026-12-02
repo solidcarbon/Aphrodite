@@ -1,5 +1,22 @@
 # Changelog
 
+## 3.8.0 (2026-12-02)
+- **Live Clip sizes in the sidebar.** Right-click a clip to choose its size: Line (as before), Half line (two side by side), Half, Wide (with its graph) or Big. Move clips up or down from the same menu, or stack one with the clip above so they take turns in one place.
+- **Studio → Layout** sets how tall the sidebar's Live Clips box can get.
+- **The sidebar shows how many tabs a workspace has**, next to its name.
+- **Pinned tabs are ordinary tabs at the top of the list**, with a pin instead of the close button, instead of a row of boxes.
+- **Site icons without contacting the site.** Sleeping tabs, History, Live Clips, the daily briefing and site lists now show the icon of a site you visited, kept encrypted on this computer from the icon your tab already showed. Never kept for private windows, Strict workspaces, sites set to Forget me, or with Save browsing history off; deleted with your history, with a site's data and with Forget me.
+- **Deleting your history keeps your downloads list and saved assistant chats.** Delete everything still removes them.
+- **Theme and Light/Dark changes blend smoothly** from the old colours into the new ones.
+- **The Shields, lock and IP panels** open with their symbol drawn in ink, the way the daily briefing does.
+- **Live Clips:** a clip of one item in a list, such as one row's button, stays on that row when the list changes order (for clips made from now on). A picture clip is no longer replaced while something covers the part, such as a sign-in box: it keeps the last picture, looks again shortly and says so if it stays covered.
+- **The tab list and the Live Clips box scroll without a scrollbar**, fading at the bottom while more is below. In the collapsed sidebar, picture clips show a centred dot like the others.
+- A long "changed … ago" note on a Live Clip no longer pushes the clip's name out of view.
+- Deleting cookies, the cache, history or a site's data now also clears Aphrodite's short-term memory of **site icons**, so a site you return to is asked for its icon again.
+- **Deleting a site's data** now works for sites opened by an IP address.
+- **Windows: automatic updates download again**, and the installer no longer carries an unused component.
+- The **privacy policy** describes the kept site icons and what deleting your history removes.
+
 ## 3.7.3 (2026-12-01)
 - **Shields keeps its count and receipt** when you stop a page from loading, and keeps counting what it blocks afterwards.
 - The **lock icon's permission dot** now shows only on the tab whose site you allowed something.
