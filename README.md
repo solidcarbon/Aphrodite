@@ -7,11 +7,11 @@
 **A calm, private browser for Windows and Linux.**<br>
 No accounts. No telemetry. No ads. Just the web, quietly.
 
-<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-c6613f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-c2577a?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
 &nbsp;
-<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/badge/Download_for_Linux-c6613f?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux"></a>
+<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/badge/Download_for_Linux-c2577a?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux"></a>
 &nbsp;
-<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/github/v/release/solidcarbon/Aphrodite?style=for-the-badge&label=latest&color=2f2a26" alt="Latest version"></a>
+<a href="https://github.com/solidcarbon/Aphrodite/releases/latest"><img src="https://img.shields.io/github/v/release/solidcarbon/Aphrodite?style=for-the-badge&label=latest&color=1e171a" alt="Latest version"></a>
 
 <sub>Windows 10 and 11 (64-bit) · Linux (64-bit, AppImage or .deb) · Free</sub>
 
@@ -19,7 +19,7 @@ No accounts. No telemetry. No ads. Just the web, quietly.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/newtab-dark.png">
-  <img src="assets/newtab-light.png" width="100%" alt="Aphrodite's new tab page, with live clips on the board and in the sidebar">
+  <img src="assets/newtab-light.png" width="100%" alt="Aphrodite's new tab page in Rosewater Reed, with live clips on the board and in the sidebar">
 </picture>
 
 </div>
@@ -118,6 +118,14 @@ Only a site's name counts, never the rest of the link, so real links like `disco
 
 ---
 
+## 🕶️ Private windows
+
+<img src="assets/private-window.png" width="100%" alt="An Aphrodite private window with its charcoal background, fedora illustration and Private Tab in the sidebar">
+
+Open a private window (`Ctrl+Shift+N`) whenever you want a clean slate. History, cookies, site data and the cache stay in memory and vanish when the window closes, while shields stay up and every private window gets a brand-new made-up device fingerprint.
+
+---
+
 ## ✨ An on-device assistant
 
 <img src="assets/assistant.png" width="100%" alt="The assistant summarising an encyclopedia article in reader view">
@@ -151,6 +159,16 @@ Aphrodite also opens **web pages saved on your computer** (.html files), handy f
 
 ---
 
+## 🧩 Chrome & Firefox extensions
+
+<img src="assets/extensions.png" width="100%" alt="The Extensions page in Aphrodite showing installed Chrome and Firefox extensions with per-site and workspace controls">
+
+Add extensions directly from the **Chrome Web Store**, **Firefox Add-ons** (via an **Add to Aphrodite** button on the extension's page), a `.zip`, `.crx` or `.xpi` file, or a local folder — including **browser VPN extensions**, which can route a workspace's connections through the VPN.
+
+Before anything installs, Aphrodite translates what the extension can access into plain English. Afterwards, you decide whether each extension runs on all sites, only sites you pick, or only when you click it, and which workspaces it belongs to.
+
+---
+
 ## 🗂️ Workspaces, tab folders & the `Ctrl+K` command palette
 
 Keep tabs by project or context, without juggling separate browser profiles:
@@ -180,9 +198,17 @@ Open any two tabs side by side (`Ctrl+\` or drag a tab onto the page), and press
 
 ## 📌 Live clips
 
-Right-click any price, score, status or chart on a page and choose **Clip this part of the page**. Clips stay live in your sidebar and on the new tab board with a small history graph, checked quietly in the background (with your logins or anonymously), and can notify you when a value changes.
+Right-click any price, score, status or chart on a page and choose **Clip this part of the page**. Clips stay live both on the **new tab board** and in the **sidebar** — in selectable styles (*Line*, *Half line*, *Half*, *Wide* with a history graph, *Big*, or stacked so clips take turns in one spot). They refresh quietly in the background (with your logins or anonymously) and can notify you when a value changes.
 
 <img src="assets/clips-board.png" width="100%" alt="Live clips on the new tab board with history graphs">
+
+---
+
+## ☀️ Daily briefing & Aphrodite Daily
+
+<img src="assets/daily-briefing.png" width="100%" alt="Aphrodite's daily briefing showing yesterday's activity, blocked trackers, live clips and Aphrodite Daily">
+
+Your morning briefing summarises yesterday's browsing and what Aphrodite blocked — sites visited, downloads, trackers, fingerprinting attempts, cleaned links and cookie pop-ups — alongside your live clips. At the bottom sits **Aphrodite Daily**: one short daily fact about the goddess Aphrodite's myths, names, symbols and history, bundled locally so nothing is fetched.
 
 ---
 
@@ -190,12 +216,12 @@ Right-click any price, score, status or chart on a page and choose **Clip this p
 
 Open **Studio** from the sidebar to restyle every part of Aphrodite as you watch. Everything stays on your computer, survives updates, and turns off at once with `Ctrl+Shift+Alt+M`:
 
-<img src="assets/studio.gif" width="100%" alt="Animated tour of Aphrodite Studio: built-in themes, colour pickers, corner roundness and fonts, toolbar sliders, and interface CSS">
+<img src="assets/studio.webp" width="100%" alt="Animated tour of Aphrodite Studio: paired light and dark themes, colour pickers, corner roundness and fonts, toolbar sliders, and interface CSS">
 
-- **13 built-in themes:** *Aphrodite*, *Sage*, *Harbor*, *Plum*, *Rosewater*, *Graphite*, *Typewriter*, *Lavender*, *Ember*, *Glacier*, *Moss*, *Espresso* and *Midnight*. Aphrodite's window and taskbar icon recolour to match.
+- **6 paired light & dark themes:** *Rosewater Reed*, *Strawberry*, *Opal Fold*, *Reeded Glass*, *Citron Cut* and *Rainlight*, each with matching light and dark artwork, plus **15 legacy colour palettes** folded underneath. Aphrodite's window and taskbar icon recolour to match.
 - **Every colour:** window, page, panels, inputs, sidebar and toolbar, separately for light and dark mode. Share a theme as a short `APH1.` code.
 - **Shape and type:** corner roundness, sidebar width, heading and interface fonts, tab height, tab title motion (*Typewriter*, *Pencil*, *Slide*) and new-tab wallpapers.
-- **Your own buttons, sliders and CSS:** add buttons, live sliders and switches to the toolbar or sidebar, write CSS for any website, or restyle any of Aphrodite's 90+ named interface parts.
+- **Your own buttons, sliders and CSS:** add buttons, live sliders and switches to the toolbar or sidebar, write CSS for any website, or restyle any of Aphrodite's 190+ named interface parts.
 
 ---
 
