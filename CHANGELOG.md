@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.9.0 (2026-12-04)
+- **Aphrodite Daily: a fact about the goddess Aphrodite every day**, closing the daily briefing. One fact a day about her myths, names, symbols, worship and the stories told about her. The facts come with Aphrodite and nothing is fetched.
+- **Studio themes** pair light and dark backdrops in Rosewater Reed, Strawberry, Opal Fold, Reeded Glass, Citron Cut and Rainlight. New profiles start with Rosewater Reed.
+- **Private windows** open on a charcoal background with a fedora illustration and a plain mask icon. New tabs are labelled **Private Tab** in the sidebar, replacing the Private label beside the browser name.
+- Closing the last tab in a workspace brings up its homepage. Searching from there opens a tab in that workspace.
+- **The app icon is rose**, matching the new default theme.
+- **The extensions menu, the Downloads and History panel and the assistant** open with their symbol drawn in ink, like the Shields, lock and IP panels.
+- **Every row in the downloads list is the same size**, however long its name or site, and the "can run programs" label no longer gets cut off.
+- **A page without a privacy grade** shows an empty slot with a graduation cap, instead of a medal.
+- **Firefox Add-ons:** an extension's page offers an **Add to Aphrodite** button, which leads to the usual notice and install dialog.
+- **Adding an extension from a store** shows a progress card with how much has downloaded, the speed, and when the package is being checked.
+- **Clearer, shorter wording** across built-in pages, dialogs, panels, Studio, the Converter, the tour and the PDF viewer.
+- The fingerprint panel now says **"Highlighted values"** were made up for a site, instead of naming a colour that only matched one theme.
+
 ## 3.8.1 (2026-12-02)
 - The **back button's** highlight no longer runs into the sidebar.
 - **Tooltips** stay Aphrodite's own when a button's label changes under the pointer, such as the shield after a click, instead of the system's white one.
