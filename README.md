@@ -274,6 +274,12 @@ Yes. You can add Chrome and Firefox extensions from the Chrome Web Store, Firefo
 </details>
 
 <details>
+<summary><b>Why don't Netflix, Spotify Web Player, or other DRM streaming sites play?</b></summary>
+<br>
+Those sites require Google's closed-source Widevine DRM module, device verification signing, and proprietary media codecs. Supporting Widevine would mean introducing closed-source DRM components, third-party binary signing, and Google component updates that conflict with Aphrodite's privacy guarantees. Non-DRM video and audio sites using open codecs (such as YouTube) work normally; for Widevine-protected services, use their desktop app.
+</details>
+
+<details>
 <summary><b>Is Aphrodite open source?</b></summary>
 <br>
 No. Aphrodite is free to use, but it's proprietary software. The open-source parts it's built on are credited in the <a href="THIRD-PARTY-NOTICES.md">third-party notices</a>.

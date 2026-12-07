@@ -1,4 +1,29 @@
 # Changelog
+<!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
+
+## 3.9.2 (2026-12-07)
+- **Frosted glass panels and refined UI:** **History**, **Downloads** and **Your day** now open as translucent frosted glass over your page instead of repeating the theme backdrop, with cleaner spacing across dialogs and panels and a centred **assistant** setup view.
+- **Crisper, aligned toolbar icons** across navigation, extensions, Shields, split view and the menu.
+- **A page without a privacy grade** shows a plain grade medal in the toolbar instead of a dashed square.
+- **Cleaner buttons, notifications and labels:** notifications now appear as warm paper slips with smoother transitions; buttons and cards no longer glow or lift on hover, and labels use squared corners instead of rounded pills.
+- **History** drops the separate Bookmarks tab and is labelled **History** throughout, with a plain **Clear history** button. Bookmarks stay on New Tab, in **Search everything** (Ctrl+K) and in Settings.
+- **More common browser shortcuts:** hard reload (**Ctrl+F5**, **Shift+F5**), stop loading (**Esc**), find next and previous (**F3** / **Ctrl+G**, **Shift+F3** / **Ctrl+Shift+G**), save page (**Ctrl+S**), view page source (**Ctrl+U**), open a local file (**Ctrl+O**), focus the address bar (**Alt+D**), close window (**Ctrl+Shift+W**), developer tools (**Ctrl+Shift+J**) and clear browsing data (**Ctrl+Shift+Delete**).
+- **Live Clips on New Tab and in the sidebar:** redesigned as calm frosted glass cards with simplified **Line**, **Half** and **Big** sizes, signed percentage changes and a quiet unseen dot without pulsing. **Studio → New Tab** adds controls for showing the board, cards per line, blur, outlines, hue and colour intensity. Clips also recover better when a page layout shifts or returns a temporary block.
+- **Workspace header in the sidebar** now shows an initial badge and a **⋯** menu button beside New folder, replacing the bottom workspace dots.
+- **Slim, transparent-track scrollbars** on websites that don’t style their own, keeping the standard scrollbar width.
+- **Expanded tracker company labels** in Shields and receipts.
+
+## 3.9.1 (2026-12-05)
+- **Downloads, Extensions, Shields and other browser panels** keep the theme’s original light or dark palette. On New Tab, the search panel, bookmark shortcuts and stat cards have their own tint controls.
+- **Pick a search engine from the New Tab search box** for just that tab. **Studio** can show outlines around search controls, bookmarks and stats separately.
+- **Adjust the hue and colour intensity** of the New Tab search panel, stats and bookmarks independently in Studio. Turning **sidebar blur** off restores the solid theme colour.
+- **Amber Fern, Mulberry Silk and Copper Basalt** join Studio with paired light and dark wallpapers.
+- **Sidebar blur** starts at 14 px. Adjust it in **Studio → Layout**.
+- **The sidebar picks up a frosted wash** from your theme wallpaper in light and dark mode. Colour-only themes use their palette, and private windows use their fedora backdrop.
+- **Changed Live Clips** start with highlighting off. You can choose a highlight in Studio, and saved choices are kept.
+- **Legacy theme tiles in Studio** have equal-height rows, including themes with two-line names.
+- **Collapsed sidebar controls** have square, rounded highlights. **Workspace headers** show the workspace name and colour without a tab count or arrow.
+- **The assistant** has a speech bubble, and built-in pages show an **outlined Petal A** in the address bar and page information panel.
 
 ## 3.9.0 (2026-12-04)
 - **Aphrodite Daily: a fact about the goddess Aphrodite every day**, closing the daily briefing. One fact a day about her myths, names, symbols, worship and the stories told about her. The facts come with Aphrodite and nothing is fetched.
