@@ -1,6 +1,22 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.9.3 (2026-12-09)
+- **Your records, a page of its own:** the **Leak log**, **Cookies & site data**, **Sites you said yes to**, **Who follows you** and **Permissions** move out of Settings to one page in the menu. When a site got real answers, its **Shields** panel and **privacy receipt** link straight to it. In Settings, **Your data** is now under **Protection**.
+- **A more precise Leak log:** it says when something got through because you **trust a site** or because of a **workspace’s protection level**, includes a trusted site’s own trackers, and names the third-party cookies that were really set. **Security checks’** cookies are on the site’s receipt instead.
+- **Shields** no longer warns that a protection switch was off when a site’s background worker only read what no browser can hide.
+- **A workspace’s protection level** also covers a site’s background service workers.
+- **Search everything** (Ctrl+K) also finds **Settings** and **Studio** options, **downloads** and **extensions**, with your words in any order. A match by name comes before the web search, so **Enter** opens it.
+- **Daily briefing redesigned** as frosted tiles over your theme’s artwork, with a small chart of the **trackers stopped** over seven days.
+- **Clearing history by date** uses one calendar: click the first day, then the last. Deleting those pages and **clearing the downloads list** ask first.
+- **Notifications** wrap their text instead of cutting it off, stay long enough to read, wait while you point at them, and keep the main button last.
+- **The icons at the bottom of the sidebar** turn dark or light to suit the picture behind them. **Studio → Layout → Bottom icons** sets them to dark, light, accent or soft grey.
+- **Built-in pages** show Aphrodite’s own mark in the address bar and page information panel.
+- **The medal of a page without a privacy grade** grows a little when you point at it, like the shield, and its highlight is centred.
+- **Windows:** the thin outline around the window takes the theme’s colour instead of the Windows accent colour.
+- **Assistant settings:** the **Speed on this computer** box fits its text when no model is downloaded.
+- **Secure DNS** no longer stalls on new connections to some providers.
+
 ## 3.9.2 (2026-12-07)
 - **Frosted glass panels and refined UI:** **History**, **Downloads** and **Your day** now open as translucent frosted glass over your page instead of repeating the theme backdrop, with cleaner spacing across dialogs and panels and a centred **assistant** setup view.
 - **Crisper, aligned toolbar icons** across navigation, extensions, Shields, split view and the menu.
