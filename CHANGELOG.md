@@ -1,6 +1,13 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.10.0 (2026-12-12)
+- **Aphrodite page information** opens in a compact popover with even spacing around the icon and description.
+- **Icons for every backdrop theme** bring the theme’s Petal A to the browser, welcome screen and Windows shortcuts. Turn off **Use legacy icons** in **Studio → Layout** to try them. Your current icons stay on by default.
+- **Uses less memory:** theme pictures are sized for your screen, the **phishing and malware lists** are kept in a more compact form, **filter list updates** no longer hold on to the downloaded lists, and the connections Aphrodite uses for its own downloads open only when first needed.
+- **Memory profiles** in **Limiters**: **High** keeps every theme picture at full size, **Default** sizes them for your screen, and **Low** turns off theme pictures and the wallpaper for the least memory.
+- **The guided tour** no longer draws a focus ring around its buttons.
+
 ## 3.9.3 (2026-12-09)
 - **Your records, a page of its own:** the **Leak log**, **Cookies & site data**, **Sites you said yes to**, **Who follows you** and **Permissions** move out of Settings to one page in the menu. When a site got real answers, its **Shields** panel and **privacy receipt** link straight to it. In Settings, **Your data** is now under **Protection**.
 - **A more precise Leak log:** it says when something got through because you **trust a site** or because of a **workspace’s protection level**, includes a trusted site’s own trackers, and names the third-party cookies that were really set. **Security checks’** cookies are on the site’s receipt instead.
