@@ -1,6 +1,10 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.10.1 (2026-12-13)
+- **The folded Petal A is now Aphrodite’s logo everywhere:** in the browser, on its **Windows and Linux icons**, in the installer and in **private windows**. Each picture theme keeps its own version, and every other theme gets the rose one.
+- **Prefer the earlier flat logo?** Turn on **Use legacy icons** in **Studio → Layout**. It now starts off for everyone, including profiles that had it on in 3.10.0.
+
 ## 3.10.0 (2026-12-12)
 - **Aphrodite page information** opens in a compact popover with even spacing around the icon and description.
 - **Icons for every backdrop theme** bring the theme’s Petal A to the browser, welcome screen and Windows shortcuts. Turn off **Use legacy icons** in **Studio → Layout** to try them. Your current icons stay on by default.

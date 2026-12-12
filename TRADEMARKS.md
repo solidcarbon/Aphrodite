@@ -1,6 +1,6 @@
 # Aphrodite trademark policy
 
-"**Aphrodite**" (when used for a web browser or related software), the **Petal A** logo (two leaning petals, rose and soft pink) and the **Twin capsules** logo (two leaning rounded capsules, rose and soft pink) are trademarks of SolidCarbon Works. Until they are registered, we use them with the ™ symbol; after registration, with ®.
+"**Aphrodite**" (when used for a web browser or related software), the **Petal A** logo (two leaning petals, rose and soft pink; in its folded, shaded form, its earlier flat form and the theme colours Aphrodite ships with) and the **Twin capsules** logo (two leaning rounded capsules, rose and soft pink) are trademarks of SolidCarbon Works. Until they are registered, we use them with the ™ symbol; after registration, with ®.
 
 ## You may, without asking
 

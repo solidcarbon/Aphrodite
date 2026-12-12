@@ -198,9 +198,9 @@ Open any two tabs side by side (`Ctrl+\` or drag a tab onto the page), and press
 
 ## 📌 Live clips
 
-Right-click any price, score, status or chart on a page and choose **Clip this part of the page**. Clips stay live both on the **new tab board** and in the **sidebar** — in selectable styles (*Line*, *Half line*, *Half*, *Wide* with a history graph, *Big*, or stacked so clips take turns in one spot). They refresh quietly in the background (with your logins or anonymously) and can notify you when a value changes.
+Right-click any price, score, status or chart on a page and choose **Clip this part of the page**. Clips stay live both on the **new tab board** and in the **sidebar** — in three sizes (*Line*, *Half* and *Big*), or stacked so clips take turns in one spot. They refresh quietly in the background (with your logins or anonymously) and can notify you when a value changes.
 
-<img src="assets/clips-board.png" width="100%" alt="Live clips on the new tab board with history graphs">
+<img src="assets/clips-board.png" width="100%" alt="Live clips on the new tab board">
 
 ---
 
@@ -218,7 +218,7 @@ Open **Studio** from the sidebar to restyle every part of Aphrodite as you watch
 
 <img src="assets/studio.webp" width="100%" alt="Animated tour of Aphrodite Studio: paired light and dark themes, colour pickers, corner roundness and fonts, toolbar sliders, and interface CSS">
 
-- **6 paired light & dark themes:** *Rosewater Reed*, *Strawberry*, *Opal Fold*, *Reeded Glass*, *Citron Cut* and *Rainlight*, each with matching light and dark artwork, plus **15 legacy colour palettes** folded underneath. Aphrodite's window and taskbar icon recolour to match.
+- **9 paired light & dark themes:** *Rosewater Reed*, *Strawberry*, *Opal Fold*, *Reeded Glass*, *Citron Cut*, *Rainlight*, *Amber Fern*, *Mulberry Silk* and *Copper Basalt*, each with matching light and dark artwork, plus **15 legacy colour palettes** folded underneath. Aphrodite's window and taskbar icon recolour to match.
 - **Every colour:** window, page, panels, inputs, sidebar and toolbar, separately for light and dark mode. Share a theme as a short `APH1.` code.
 - **Shape and type:** corner roundness, sidebar width, heading and interface fonts, tab height, tab title motion (*Typewriter*, *Pencil*, *Slide*) and new-tab wallpapers.
 - **Your own buttons, sliders and CSS:** add buttons, live sliders and switches to the toolbar or sidebar, write CSS for any website, or restyle any of Aphrodite's 190+ named interface parts.
