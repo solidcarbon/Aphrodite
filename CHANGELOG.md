@@ -1,6 +1,44 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.12.0 (2026-12-15)
+- **Reader view appearance:** the **Aa** button opens a panel where you pick the **paper** (**Theme**, **Ivory**, **Sepia** or **Ink**), the **typeface** (**Serif** or **Sans**), the **column width** (**Narrow**, **Book** or **Wide**) and the **text size**. Changes apply at once without losing your place and are remembered. The reader bar sits at the top centre and shows the **reading time**, and a thin line at the top shows how far you’ve read.
+- **Workspace icons:** give each workspace its own icon with **Change icon** in the workspace menu. The menu lists your workspaces by their icons.
+- **Split view:** each side is its own rounded pane, and the one you’re using is outlined. **Right-click the divider** to **swap the panes**, reset to **50 / 50** or exit split view. The split view button is greyed out while no tab is open.
+- **A new message box for the assistant:** the **page switch** names the site it reads, **Tools** holds **Summarise**, **Explain** and **Translate**, and an empty chat suggests questions to start with. Every answer has a **Copy** button, and going back from **Saved chats** returns you to the chat you were in.
+- **Search everything** (**Ctrl+K**) shows each page’s own icon instead of a letter, including **built-in pages** such as New tab, Studio and Your records, and highlights the words you typed. Shortcuts show as keys.
+- **Search suggestions** show the site’s icon for open tabs, bookmarks and history, with a line between the search rows and the rest. The highlight on the **first and last rows** follows the curve of the list.
+- **Frosted glass** for menus, search suggestions, **Search everything**, the find bar and the reader bar.
+- **Find in page** turns red and gives a small shake when nothing matches, and counts matches in **reader view** too.
+- **New Tab:** bookmark shortcuts have a **⋯** menu instead of the remove cross, and the **protection stats** open **Your records**.
+- **Menus close when you click their button again**, like Shields and the IP panel: the workspace menu, a Live Clip’s **⋯** and the New Tab search engine.
+- **Rename** shows a pencil in the workspace and Live Clips menus.
+- **Moving tabs in the sidebar:** the drop line follows the pointer smoothly, a tab can go just below the one you’re over, and a small drag no longer sends it to the bottom of the list.
+- **Live Clips:** clicking the **⋯** button no longer sometimes opens the clip instead of its menu, and a click is no longer lost while the board refreshes.
+- **Menus and Search everything** no longer shift their text by a pixel when you point at a row.
+- **Studio:** **Dark mode accent** gets its own colour code box, theme previews show your theme’s own colours, **Enter** saves a theme name or applies a theme code, and the page keeps its place after saving, importing or deleting a theme. **The address bar** follows the **highlight style** you chose.
+- **Side menus** on Settings, Studio and other built-in pages mark the section you’ve scrolled to.
+- **Press Enter** to add a search keyword, a site that never sleeps, or a site for an extension. Extensions also get an **Add** button there.
+- **Your records:** **Delete all** is greyed out when there is no site data, and changing a permission updates its row straight away. Resetting a site in **Settings → Shields** updates the list at once.
+- **Shields panel:** **Reset this site** has its own row, and with no tab open the shield button shows the week’s summary.
+- **The welcome animation** no longer draws a soft blur around its card or the pen tip.
+- **Windows:** no outline around the window, and its corners stay rounded.
+- **Button text stays readable** on light accent colours in the PDF viewer, on extension badges and on red confirm buttons.
+
+### Security
+- **Assistant privacy:** with **This page** off, the assistant skips reading the page text and your selection. Page tools ask you to switch it on first.
+- **Security updates** for the **browser engine**, the **local assistant** and the library that cleans up web content in **Reader view** and the **Converter**.
+- **Reduced attack surface:** removed unnecessary development tools from the **local assistant** without changing its features.
+
+## 3.11.0 (2026-12-14)
+- **Streamer Mode** hides sensitive details while you share your screen or record, including in **private windows**. In **Settings → Streamer mode**, choose what to hide and whether to use **Placeholders** or **Solid redact bars**. You can also toggle it from **Search everything** (**Ctrl+K**).
+- **Browser privacy controls** let you hide your **IP address**, full URL paths, history, downloads, Daily briefing, personal records, bookmark shortcuts, Live Clips, extensions, usernames, file names and sensitive notifications. **Shields** keeps statistics visible while hiding the **Most blocked** list.
+- **Automatic webpage redaction** covers detected **email addresses**, **IP addresses**, **phone numbers** and **card numbers** as pages load and change. It also masks revealed **password fields** without changing what you submit.
+- **Account protection** hides personal pages and sign-in screens on supported services. It also blocks common **third-party sign-in prompts**.
+- **Custom redaction** lets you cover **entire websites** or **pick individual elements** to hide whenever Streamer Mode is on. Your rules are stored **encrypted on this computer**.
+- **Search suggestions** in the **New Tab search box** and **address bar** use open tabs, bookmarks and history by default. In **Settings → Search**, choose **Off**, **Local only** (default) or **Live suggestions**, which send partial searches to supported engines as you type. Press **Tab** to complete a suggestion. **Private windows** skip history and live suggestions. **Streamer Mode** turns off both lists.
+- **Block passkeys** is **on by default** in **Settings → Shields** to prevent system passkey and security-key prompts. You can change it for individual websites from the **shield button**.
+
 ## 3.10.1 (2026-12-13)
 - **The folded Petal A is now Aphrodite’s logo everywhere:** in the browser, on its **Windows and Linux icons**, in the installer and in **private windows**. Each picture theme keeps its own version, and every other theme gets the rose one.
 - **Prefer the earlier flat logo?** Turn on **Use legacy icons** in **Studio → Layout**. It now starts off for everyone, including profiles that had it on in 3.10.0.
