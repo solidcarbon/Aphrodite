@@ -1,6 +1,18 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.14.0 (2026-12-16)
+- **New icons:** most interface icons now come from **Lucide**, and things that mean different things no longer share an icon: **failed actions**, **form mistakes**, **unsaved changes** and **private-window limits** each have their own.
+- **Private windows** now have a charcoal **Petal A** with a copper band to match the fedora. Look for it on the **taskbar**, in the **sidebar** and on **new tabs**.
+- **Metropolis** is a new font in **Studio → Shape & type** for headings, interface text and numbers.
+- **Your controls** can use any of the new icons.
+- **Tab animations:** tabs now open with **Petal bloom** and close with **3D flip** unless you chose others.
+- **Workspaces:** the leftover **Change colour** option is gone from the workspace menu.
+- **Panels** no longer flash a scrollbar as they open.
+
+### Security
+- **Saved sign-ins:** while Aphrodite’s sign-in list is open, **arrow keys, Enter and Escape** go straight to the list, so the page never sees them, and any other key or click closes it. A sign-in’s **note** stays hidden until you **reveal** it with your **primary password**, like its password.
+
 ## 3.13.0 (2026-12-16)
 - **Saved sign-ins:** Aphrodite can keep the sign-ins you use, **encrypted on this computer** and opened with a **primary password** (or **Windows**, if you choose). Nothing is synced or sent.
 - **Filling:** click a sign-in box and pick from **Aphrodite’s own list** under it. A sign-in is filled only on the site it was saved for, **never into hidden boxes** and never into a frame from another site. Picking from a username box fills only the username.

@@ -203,9 +203,19 @@ They are built with the packages below. Each one's own licence file is in its fo
 | yargs-parser | 21.1.1 | ISC | https://github.com/yargs/yargs-parser |
 | yoctocolors | 2.2.0 | MIT | https://github.com/sindresorhus/yoctocolors |
 
-## Font
+## Fonts
 
 **Source Serif 4** (© Adobe), packaged by Fontsource (`@fontsource-variable/source-serif-4` 5.3.0). It's licensed under the **SIL Open Font License 1.1** (`licenses/OFL-1.1.txt`). It's bundled with Aphrodite and isn't sold on its own.
+
+**Metropolis** Regular (by Chris Simpson), packaged by Fontsource (`@fontsource/metropolis` 5.3.0). It's dedicated to the public domain under the **Unlicense**, so no licence text is required; it's bundled with Aphrodite and isn't sold on its own. Source: https://fontsource.org/fonts/metropolis
+
+## Icons
+
+Most interface icons come from **Lucide** 1.86.0 (© Lucide Icons and Contributors, ISC licence; the icons Lucide derived from Feather are © Cole Bemis, MIT licence): `licenses/Lucide-ISC.txt`. Source: https://github.com/lucide-icons/lucide
+
+The puzzle piece and cookie icons come from **Phosphor Icons** 2.1.1 (© Phosphor Icons, MIT licence): `licenses/Phosphor-MIT.txt`. Source: https://github.com/phosphor-icons/core
+
+The icon shapes are copied unmodified; Aphrodite draws the Lucide ones with a thinner line.
 
 ## MIT, ISC, BSD and similar permissive licences
 
