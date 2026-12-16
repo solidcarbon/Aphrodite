@@ -1,6 +1,24 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.13.0 (2026-12-16)
+- **Saved sign-ins:** Aphrodite can keep the sign-ins you use, **encrypted on this computer** and opened with a **primary password** (or **Windows**, if you choose). Nothing is synced or sent.
+- **Filling:** click a sign-in box and pick from **Aphrodite’s own list** under it. A sign-in is filled only on the site it was saved for, **never into hidden boxes** and never into a frame from another site. Picking from a username box fills only the username.
+- **Save this sign-in?** appears after you sign in, with **Never for this site**. **Private windows** never offer to save, but can fill your saved sign-ins.
+- **The Passwords page** (**Manage passwords** in the list) lets you search, copy, show, edit and delete sign-ins. **Show** and **Copy** ask for the primary password again, and a copied password is **cleared from the clipboard after 30 seconds** and kept out of Windows clipboard history.
+- **Settings → Passwords:** turn save offers on or off, choose when sign-ins **lock** (**5 minutes**, **15 minutes**, **1 hour** or **when Aphrodite closes**; they also lock when the computer locks or sleeps), change how they open, or delete them all.
+- **Streamer Mode** gets a **Saved sign-ins** switch that hides sites and usernames in the list, the save notice and the Passwords page. Filling still works.
+- **Secure DNS:** one provider choice has been removed. Profiles that used it switch to the **default provider**.
+- **“Trust this site?” and “Bot checks are blocked” notices** are **off by default** for new profiles. Turn them on in **Settings → Shields**.
+- **Your records** is one page that scrolls like Settings, with the side menu jumping between its lists.
+- **Side menus** keep the section you picked marked, also when it is too short to reach the top.
+
+### Security
+- **Extensions** can open and delete only files they downloaded themselves, never open files that can run programs, and **ask every time** before opening one. Their cookie access is checked against each cookie’s own site, and **Save page** checks that the tab didn’t change while you chose.
+- **Pop-up windows** are judged by the page that opened them while they are still blank, for the **local network shield** and other protections.
+- **Cookie pop-up results** are only recorded when they match your setting for the site shown in the tab.
+- **Links and files opened from other apps** can never be read as start-up switches.
+
 ## 3.12.0 (2026-12-15)
 - **Reader view appearance:** the **Aa** button opens a panel where you pick the **paper** (**Theme**, **Ivory**, **Sepia** or **Ink**), the **typeface** (**Serif** or **Sans**), the **column width** (**Narrow**, **Book** or **Wide**) and the **text size**. Changes apply at once without losing your place and are remembered. The reader bar sits at the top centre and shows the **reading time**, and a thin line at the top shows how far you’ve read.
 - **Workspace icons:** give each workspace its own icon with **Change icon** in the workspace menu. The menu lists your workspaces by their icons.

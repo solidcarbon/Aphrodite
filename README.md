@@ -126,6 +126,12 @@ Open a private window (`Ctrl+Shift+N`) whenever you want a clean slate. History,
 
 ---
 
+## 🎥 Streamer Mode
+
+Sharing your screen or recording? **Streamer Mode** hides what viewers shouldn't see: your **IP address**, history, downloads, bookmark shortcuts, usernames, file names and sensitive notifications. On pages, it covers **email addresses**, **phone numbers**, **card numbers** and revealed **passwords** as they appear, hides sign-in screens on supported services, and lets you cover **whole websites** or **single parts of a page** you pick. Choose **Placeholders** or **Solid redact bars** in Settings, or switch it on from `Ctrl+K`. Your own rules are stored encrypted on your computer.
+
+---
+
 ## ✨ An on-device assistant
 
 <img src="assets/assistant.png" width="100%" alt="The assistant summarising an encyclopedia article in reader view">
@@ -177,7 +183,7 @@ Keep tabs by project or context, without juggling separate browser profiles:
 <tr>
 <td width="50%" valign="top" align="center">
 <img src="assets/workspaces.png" width="100%" alt="Workspaces menu, tab folders and sleeping tabs in the sidebar"><br>
-<sub><b>Workspaces, folders & sleeping tabs</b>: each workspace can have its own <b>separate logins</b>, its own <b>protection level</b> (Strict, Balanced, Compatible) and its own <b>Studio theme</b></sub>
+<sub><b>Workspaces, folders & sleeping tabs</b>: each workspace can have its own <b>icon</b>, its own <b>separate logins</b>, its own <b>protection level</b> (Strict, Balanced, Compatible) and its own <b>Studio theme</b></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="assets/command-palette.png" width="100%" alt="The Ctrl+K command palette"><br>
@@ -190,7 +196,7 @@ Keep tabs by project or context, without juggling separate browser profiles:
 
 ## 📖 Split view & reader view
 
-Open any two tabs side by side (`Ctrl+\` or drag a tab onto the page), and press `F9` on an article for a calm, distraction-free **reader view**:
+Open any two tabs side by side (`Ctrl+\` or drag a tab onto the page), and press `F9` on an article for a calm, distraction-free **reader view**. Its **Aa** button sets the paper (**Ivory**, **Sepia**, **Ink** or your theme), the typeface, the column width and the text size, and it shows the reading time:
 
 <img src="assets/reader.png" width="100%" alt="Split view showing reader view on the left beside reading notes on the right">
 
