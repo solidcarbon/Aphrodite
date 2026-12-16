@@ -126,6 +126,17 @@ Open a private window (`Ctrl+Shift+N`) whenever you want a clean slate. History,
 
 ---
 
+## 🔑 Saved sign-ins
+
+Aphrodite can keep the sign-ins you use, **encrypted on your computer** and opened with a **primary password** (or with Windows or your Linux keyring, if you choose). Nothing is synced or sent.
+
+- **You pick, Aphrodite fills.** Click a sign-in box and choose from **Aphrodite's own list** under it. Sign-ins are never filled into hidden boxes, and never handed to a frame from another site.
+- **Save this sign-in?** appears after you sign in, with **Never for this site**. Private windows never offer to save, but can fill your saved sign-ins.
+- **The Passwords page** lists everything you saved. **Show** and **Copy** ask for the primary password again, and a copied password is **cleared from the clipboard after 30 seconds**.
+- **Locks by itself** after 5 minutes, 15 minutes, 1 hour or when Aphrodite closes, and **Streamer Mode** hides the sites and usernames of your saved sign-ins while you share your screen.
+
+---
+
 ## 🎥 Streamer Mode
 
 Sharing your screen or recording? **Streamer Mode** hides what viewers shouldn't see: your **IP address**, history, downloads, bookmark shortcuts, usernames, file names and sensitive notifications. On pages, it covers **email addresses**, **phone numbers**, **card numbers** and revealed **passwords** as they appear, hides sign-in screens on supported services, and lets you cover **whole websites** or **single parts of a page** you pick. Choose **Placeholders** or **Solid redact bars** in Settings, or switch it on from `Ctrl+K`. Your own rules are stored encrypted on your computer.
