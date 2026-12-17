@@ -1,6 +1,15 @@
 # Changelog
 <!-- Format rule: always keep the original Aphrodite style used in prior releases — concise plain-English bullets with **bold highlighted** lead-ins and key words/phrases. Never write plain unbolded paragraphs or invent a new style. -->
 
+## 3.14.1 (2026-12-17)
+- **Sleeping tabs** show the **moon** icon again.
+- **Site icons** in **SVG and ICO** format now appear in tabs and bookmarks.
+- **Live Clips** now show the **site’s icon** in notifications when one is available.
+
+### Security
+- **Taskbar badges** are blocked so websites can’t put a **dot or number** on Aphrodite’s taskbar button.
+- **Site icons** are converted to **small PNGs** before they reach the browser window. Aphrodite draws SVGs and oversized images in a **separate sandbox** with network access blocked.
+
 ## 3.14.0 (2026-12-16)
 - **New icons:** most interface icons now come from **Lucide**, and things that mean different things no longer share an icon: **failed actions**, **form mistakes**, **unsaved changes** and **private-window limits** each have their own.
 - **Private windows** now have a charcoal **Petal A** with a copper band to match the fedora. Look for it on the **taskbar**, in the **sidebar** and on **new tabs**.
